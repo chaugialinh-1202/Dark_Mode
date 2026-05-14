@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Tour Đà Lạt Price Card - Full Dark Mode</title>
+</head>
+<body class="min-h-screen flex items-center justify-center transition-colors duration-300 bg-gray-100">
+
+  <input type="checkbox" id="theme-toggle" class="peer hidden" />
+
+  <div class="fixed inset-0 -z-10 transition-colors duration-300 
+              bg-gray-100 
+              peer-checked:bg-[#121212]">
+  </div>
+
+  <div class="w-full max-w-sm mx-4 p-8 rounded-2xl shadow-xl transition-all duration-300
+              bg-white text-gray-800 border border-gray-100
+              peer-checked:bg-[#1e1e1e] peer-checked:text-gray-100 peer-checked:border-gray-800">
+    
+    <div class="text-center mb-6">
+      <h2 class="text-2xl font-bold tracking-wide">Tour Đà Lạt</h2>
+      <p class="text-sm mt-1 text-gray-500 peer-checked:text-gray-400">3 Ngày 2 Đêm</p>
+    </div>
+
+    <div class="text-center mb-6 border-b border-gray-100 pb-6 peer-checked:border-gray-800">
+      <span class="text-3xl font-extrabold text-blue-600 peer-checked:text-blue-400">2.500.000đ</span>
+      <span class="text-sm font-medium text-gray-500 peer-checked:text-gray-400">/khách</span>
+    </div>
+
+    <ul class="space-y-4 text-sm font-medium mb-8">
+      <li class="flex items-center gap-3">
+        <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+        Khách sạn 4 sao trung tâm
+      </li>
+      <li class="flex items-center gap-3">
+        <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+        Xe Limousine đưa đón tận nơi
+      </li>
+      <li class="flex items-center gap-3">
+        <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+        Vé tham quan tất cả các điểm
+      </li>
+    </ul>
+
+    <button class="w-full py-3.5 bg-blue-600 text-white font-semibold rounded-xl shadow-lg shadow-blue-500/20 hover:bg-blue-700 active:scale-[0.98] transition-all duration-200 uppercase tracking-wider text-sm">
+      Đặt Tour Ngay
+    </button>
+  </div>
+
+  <label for="theme-toggle" 
+         class="fixed bottom-6 right-6 px-4 py-2.5 rounded-xl shadow-md cursor-pointer select-none font-medium text-xs border transition-all duration-300 active:scale-95
+                bg-white text-gray-700 border-gray-200 hover:bg-gray-50
+                peer-checked:bg-gray-800 peer-checked:text-gray-200 peer-checked:border-gray-700 peer-checked:hover:bg-gray-700">
+    <span class="inline peer-checked:hidden">🌙 Đổi Giao Diện</span>
+    <span class="hidden peer-checked:inline">☀️ Đổi Giao Diện</span>
+  </label>
+
+</body>
+</html>
